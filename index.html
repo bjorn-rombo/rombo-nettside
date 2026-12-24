@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#040609">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preload" href="fonts/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="alternate" hreflang="en" href="en/index.html">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -22,7 +23,13 @@
           </svg>
           <span class="wordmark">Rombo</span>
         </a>
-        <a class="nav-link" href="#kontakt">Kontakt</a>
+        <nav class="nav-links" aria-label="Hovedmeny">
+          <a class="nav-link" href="om-rombo.html">Om Rombo</a>
+          <a class="nav-link" href="personvern.html">Barn og personvern</a>
+          <a class="nav-link" href="om-oss.html">Om oss</a>
+          <a class="nav-link" href="kontakt.html">Kontakt</a>
+          <a class="nav-link nav-lang" href="en/index.html" hreflang="en" lang="en" title="English">EN</a>
+        </nav>
       </header>
 
       <div class="hero-body">
@@ -38,7 +45,10 @@
   <section class="how">
     <div class="wrap how-grid">
       <h2 class="label">Slik virker det</h2>
-      <p class="how-text">Spilleren velger selv tid, sted og utstyr, og eier sin egen reise. Rombo foreslår passende økter.</p>
+      <div>
+        <p class="how-text">Spilleren velger selv tid, sted og utstyr, og eier sin egen reise. Rombo foreslår passende økter.</p>
+        <p class="how-more"><a href="om-rombo.html">Les mer om Rombo →</a></p>
+      </div>
     </div>
   </section>
 
@@ -46,7 +56,7 @@
     <div class="wrap contact-grid">
       <div>
         <h2 class="label label-aqua">Status</h2>
-        <p class="body">Rombo er under utvikling og testes i en lukket pilot. Vil du høre mer om samarbeid, kan du ta kontakt.</p>
+        <p class="body">Rombo er under utvikling og forberedes for en lukket pilot. Vil du høre mer om samarbeid, kan du ta kontakt.</p>
       </div>
       <div>
         <h2 class="label label-aqua">Kontakt</h2>
@@ -74,6 +84,7 @@
   <footer class="footer">
     <div class="wrap">
       <p>Rombo drives av Renning AS, org.nr. 938 655 383.</p>
+      <p class="footer-links"><a href="om-rombo.html">Om Rombo</a> <a href="personvern.html">Barn og personvern</a> <a href="om-oss.html">Om oss</a> <a href="kontakt.html">Kontakt</a></p>
     </div>
   </footer>
 
